@@ -3,7 +3,7 @@
 ## About Me
 
 🌍 **Young Innovator & SocialTech Builder** | Founder — **KivuGuard**, **Genyss** & **Findapp**  
-🏆 **GYAF Winner 2025** | **CTO — JamboLab DRC**  
+**Founder Findapp DRC** | **CTO — JamboLab DRC**  
 **AI • IoT • EdTech Engineer | Tech for Peace, Education & Local Impact**
 
 I am **Elie Yossa**, an **Electronics and Software Engineer**, AI enthusiast, and social innovator passionate about building technologies that solve **real-world problems in Africa**, particularly in regions affected by conflict, limited infrastructure, and digital exclusion.
